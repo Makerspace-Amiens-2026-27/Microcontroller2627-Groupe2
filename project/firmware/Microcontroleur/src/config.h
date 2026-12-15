@@ -30,3 +30,10 @@ constexpr int      BALL_SIZE      = 6;
 constexpr float    BALL_SPEED     = 3.0f;    // pixels par image
 constexpr uint32_t SERVE_DELAY_MS = 1000;    // pause avant chaque service
 constexpr int      START_LIVES    = 3;
+
+
+constexpr int PRESSED_LEVEL = LOW;           // niveau lu quand on appuie
+constexpr unsigned long DEBOUNCE_MS = 30;
+
+
+constexpr int JOYSTICK_DEADZONE = 300;
