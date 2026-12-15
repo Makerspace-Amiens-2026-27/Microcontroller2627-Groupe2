@@ -37,3 +37,8 @@ constexpr unsigned long DEBOUNCE_MS = 30;
 
 
 constexpr int JOYSTICK_DEADZONE = 300;
+
+constexpr char WIFI_SSID[]     = "Console-Binome2";
+constexpr char WIFI_PASSWORD[] = "TKTTEAMS";
+
+

@@ -2,6 +2,7 @@
 #include "game.h"
 #include "input.h"
 #include "renderer.h"
+#include "web.h"
 
 static Game game;
 
@@ -16,10 +17,16 @@ static Renderer renderer({
     .rotation  = 2
 });
 
+static Web web({
+    .ssid     = WIFI_SSID,
+    .password = WIFI_PASSWORD
+});
+
 void setup() {
     Serial.begin(115200);
 
     renderer.begin();
+    web.begin();
 
     pinMode(PIN_JOYSTICK_SELECT, INPUT_PULLUP);
     calibrateJoystick();  // ne pas toucher au joystick pendant le démarrage
@@ -46,4 +53,6 @@ void loop() {
 
     // 3. Afficher
     renderer.draw(game);
+
+    web.update();
 }
